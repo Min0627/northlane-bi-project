@@ -1,0 +1,368 @@
+employee_id,site,role,shift,hire_date,exit_date,exit_reason,monthly_salary
+1,Selangor,Packer,Night,2023-10-30,,,2061.0
+2,Selangor,Dispatcher,Day,2023-12-13,2024-09-05,Career move,2299.0
+3,Selangor,Picker,Day,2021-10-27,,,2045.0
+4,Selangor,Team lead,Night,2021-10-28,2025-02-14,Workload,3424.0
+5,Selangor,Picker,Day,2022-12-15,2025-04-05,Career move,1950.0
+6,Selangor,Picker,Day,2022-12-29,,,2055.0
+7,Selangor,Picker,Day,2020-02-10,2025-08-04,Career move,2010.0
+8,Selangor,Dispatcher,Night,2023-05-20,2024-06-21,Workload,2418.0
+9,Selangor,Picker,Night,2023-01-31,,,2034.0
+10,Selangor,Picker,Night,2021-10-16,,,2040.0
+11,Selangor,Team lead,Day,2021-10-08,2025-04-10,Workload,3430.0
+12,Selangor,Dispatcher,Day,2023-10-14,2025-06-05,Workload,2408.0
+13,Selangor,Packer,Day,2021-07-31,,,2030.0
+14,Selangor,Packer,Day,2020-08-25,2024-01-26,Personal,1966.0
+15,Selangor,Picker,Night,2023-03-24,2025-11-29,Workload,2066.0
+16,Selangor,Dispatcher,Day,2021-10-10,2025-03-03,Career move,2344.0
+17,Selangor,Dispatcher,Night,2021-09-25,,,2438.0
+18,Selangor,Picker,Day,2020-11-18,2025-11-07,Personal,2011.0
+19,Selangor,Picker,Day,2023-11-13,2024-04-21,Career move,1965.0
+20,Selangor,Dispatcher,Day,2023-01-17,,,2277.0
+21,Selangor,Picker,Day,2019-12-10,,,2023.0
+22,Selangor,Dispatcher,Day,2021-05-24,2025-02-17,Pay,2259.0
+23,Selangor,Packer,Day,2022-04-04,,,1939.0
+24,Selangor,Packer,Night,2020-03-04,2024-04-13,Career move,1934.0
+25,Selangor,Packer,Day,2021-02-26,,,2006.0
+26,Selangor,Picker,Day,2023-09-20,,,2156.0
+27,Selangor,Packer,Day,2023-01-19,,,2067.0
+28,Selangor,Dispatcher,Night,2021-06-02,2025-09-21,Pay,2584.0
+29,Selangor,Picker,Day,2023-08-08,,,2146.0
+30,Selangor,Picker,Night,2022-04-23,2024-01-17,Career move,1901.0
+31,Selangor,Picker,Day,2023-05-27,2024-02-07,Personal,1959.0
+32,Selangor,Picker,Day,2020-08-21,2024-11-03,Pay,1963.0
+33,Selangor,Picker,Day,2020-03-09,2025-12-01,Pay,1900.0
+34,Selangor,Picker,Day,2022-09-01,,,2117.0
+35,Selangor,Packer,Day,2021-11-04,,,2077.0
+36,Selangor,Picker,Day,2022-01-25,,,2049.0
+37,Selangor,Picker,Day,2020-11-05,2025-05-27,Workload,2129.0
+38,Selangor,Picker,Day,2020-01-15,,,2080.0
+39,Selangor,Packer,Night,2020-07-09,,,1953.0
+40,Selangor,Picker,Day,2021-10-01,2024-06-22,Workload,1922.0
+41,Selangor,Picker,Day,2023-02-18,2025-09-24,Workload,2148.0
+42,Selangor,Dispatcher,Day,2020-09-29,2025-07-26,Career move,2489.0
+43,Selangor,Picker,Day,2022-10-19,,,1979.0
+44,Selangor,Team lead,Day,2021-09-15,,,3161.0
+45,Selangor,Packer,Day,2020-03-11,,,2051.0
+46,Selangor,Picker,Day,2022-08-12,,,2105.0
+47,Selangor,Picker,Night,2020-03-03,2024-05-17,Workload,2032.0
+48,Selangor,Picker,Night,2021-12-19,,,2160.0
+49,Selangor,Picker,Night,2020-03-06,,,1988.0
+50,Selangor,Dispatcher,Day,2022-10-30,,,2573.0
+51,Selangor,Dispatcher,Day,2020-05-06,,,2468.0
+52,Selangor,Picker,Day,2022-05-15,,,2086.0
+53,Selangor,Packer,Day,2022-11-18,2024-11-29,Workload,2083.0
+54,Selangor,Team lead,Day,2020-08-04,2025-07-11,Career move,3486.0
+55,Selangor,Picker,Night,2021-10-28,,,1961.0
+56,Selangor,Packer,Day,2020-10-16,,,2070.0
+57,Selangor,Dispatcher,Day,2022-04-27,2024-04-30,Personal,2437.0
+58,Selangor,Picker,Day,2021-10-05,,,1893.0
+59,Selangor,Packer,Day,2022-06-18,,,2017.0
+60,Selangor,Picker,Night,2021-05-25,,,2020.0
+61,Selangor,Picker,Day,2022-07-03,,,2030.0
+62,Selangor,Packer,Night,2022-09-28,2024-01-25,Career move,1945.0
+63,Selangor,Picker,Night,2021-07-10,,,1898.0
+64,Selangor,Picker,Night,2021-07-24,,,1930.0
+65,Selangor,Dispatcher,Night,2022-07-15,,,2510.0
+66,Selangor,Dispatcher,Day,2022-08-27,2024-06-14,Personal,2335.0
+67,Selangor,Packer,Day,2022-08-11,2025-10-16,Career move,2004.0
+68,Selangor,Picker,Day,2020-07-04,2024-06-22,Career move,2032.0
+69,Selangor,Dispatcher,Day,2023-04-08,,,2330.0
+70,Selangor,Packer,Day,2020-02-15,,,1910.0
+71,Selangor,Dispatcher,Day,2023-09-27,,,2385.0
+72,Selangor,Dispatcher,Day,2022-04-02,2025-05-16,Career move,2552.0
+73,Selangor,Packer,Day,2023-08-21,,,2090.0
+74,Selangor,Team lead,Night,2022-06-06,,,3281.0
+75,Selangor,Dispatcher,Day,2023-09-18,,,2272.0
+76,Selangor,Picker,Night,2020-05-19,,,2048.0
+77,Selangor,Dispatcher,Day,2022-11-01,,,2396.0
+78,Selangor,Dispatcher,Day,2022-10-29,,,2421.0
+79,Selangor,Picker,Day,2022-04-09,,,2004.0
+80,Selangor,Team lead,Day,2020-07-14,,,3404.0
+81,Johor,Picker,Day,2022-05-25,2024-08-15,Pay,1965.0
+82,Johor,Packer,Day,2023-01-31,,,2077.0
+83,Johor,Picker,Night,2023-04-09,2025-03-20,Workload,1998.0
+84,Johor,Packer,Day,2023-11-01,2025-05-09,Pay,1926.0
+85,Johor,Picker,Night,2023-03-07,2024-07-27,Personal,2138.0
+86,Johor,Packer,Day,2023-09-06,2025-05-20,Pay,1931.0
+87,Johor,Dispatcher,Day,2023-02-27,2024-04-23,Personal,2284.0
+88,Johor,Picker,Day,2021-05-13,2025-10-05,Career move,1923.0
+89,Johor,Packer,Day,2021-08-20,,,2028.0
+90,Johor,Dispatcher,Day,2019-12-08,2025-03-03,Career move,2445.0
+91,Johor,Packer,Night,2020-03-31,,,1979.0
+92,Johor,Picker,Day,2022-04-29,,,1903.0
+93,Johor,Packer,Day,2020-04-30,2025-11-13,Pay,1878.0
+94,Johor,Picker,Day,2020-04-12,,,1991.0
+95,Johor,Picker,Night,2022-01-09,2024-09-10,Workload,2005.0
+96,Johor,Packer,Night,2022-06-15,,,1936.0
+97,Johor,Picker,Night,2022-05-08,2025-02-08,Pay,2021.0
+98,Johor,Picker,Day,2023-04-15,2025-09-21,Pay,2085.0
+99,Johor,Picker,Day,2022-07-18,,,2058.0
+100,Johor,Picker,Night,2022-06-02,2025-03-05,Pay,2051.0
+101,Johor,Packer,Day,2021-04-22,2025-04-28,Career move,1985.0
+102,Johor,Packer,Day,2023-10-03,2025-11-21,Workload,1888.0
+103,Johor,Picker,Day,2020-03-25,,,2049.0
+104,Johor,Team lead,Day,2023-12-01,2024-01-23,Career move,3175.0
+105,Johor,Team lead,Night,2020-02-28,2024-08-28,Career move,3431.0
+106,Johor,Packer,Day,2022-01-19,2025-09-08,Career move,1956.0
+107,Johor,Packer,Night,2023-05-14,2025-03-26,Personal,1992.0
+108,Johor,Dispatcher,Day,2020-04-23,,,2546.0
+109,Johor,Team lead,Day,2022-07-04,2025-03-25,Career move,3274.0
+110,Johor,Picker,Night,2020-01-31,,,1908.0
+111,Johor,Packer,Day,2021-01-06,2025-02-04,Workload,2076.0
+112,Johor,Dispatcher,Night,2022-09-01,2024-09-16,Workload,2379.0
+113,Johor,Packer,Night,2020-05-19,,,1944.0
+114,Johor,Picker,Day,2023-08-08,2025-06-30,Workload,1963.0
+115,Johor,Dispatcher,Day,2021-05-15,2025-09-18,Workload,2397.0
+116,Johor,Picker,Day,2022-05-20,,,2026.0
+117,Johor,Picker,Day,2022-04-20,,,2116.0
+118,Johor,Picker,Night,2022-01-27,2025-09-06,Personal,2082.0
+119,Johor,Dispatcher,Day,2021-01-07,,,2428.0
+120,Johor,Packer,Night,2020-12-24,,,2042.0
+121,Johor,Picker,Day,2021-07-31,2025-05-09,Career move,2117.0
+122,Johor,Packer,Day,2021-11-15,,,1849.0
+123,Johor,Dispatcher,Night,2020-03-06,2025-03-26,Personal,2455.0
+124,Johor,Team lead,Night,2020-03-07,2025-10-06,Workload,3122.0
+125,Johor,Picker,Night,2021-07-02,2025-04-24,Pay,1966.0
+126,Johor,Picker,Night,2023-08-10,,,2093.0
+127,Johor,Picker,Night,2022-06-03,2025-03-29,Workload,2102.0
+128,Johor,Dispatcher,Night,2023-07-03,,,2553.0
+129,Johor,Picker,Day,2023-12-20,2025-03-20,Personal,2020.0
+130,Johor,Dispatcher,Day,2023-07-31,2025-06-14,Workload,2284.0
+131,Johor,Picker,Night,2020-02-28,2024-08-28,Workload,1915.0
+132,Johor,Picker,Night,2021-07-12,2024-04-06,Workload,1948.0
+133,Johor,Packer,Night,2021-04-13,2024-09-17,Pay,1935.0
+134,Johor,Picker,Day,2023-08-11,2025-04-04,Career move,2027.0
+135,Johor,Packer,Night,2023-01-18,2025-04-13,Pay,2009.0
+136,Johor,Packer,Day,2021-07-18,2024-04-25,Career move,1877.0
+137,Johor,Picker,Day,2022-02-19,,,1933.0
+138,Johor,Team lead,Night,2020-03-15,2025-06-18,Workload,3182.0
+139,Johor,Picker,Day,2023-08-01,2024-05-01,Career move,2091.0
+140,Johor,Picker,Night,2023-04-19,2024-10-16,Career move,1965.0
+141,Pulau Pinang,Picker,Day,2021-02-12,,,1927.0
+142,Pulau Pinang,Packer,Night,2021-11-06,2025-01-08,Career move,1951.0
+143,Pulau Pinang,Picker,Day,2021-09-28,,,1949.0
+144,Pulau Pinang,Packer,Night,2022-06-22,2024-09-02,Personal,1934.0
+145,Pulau Pinang,Team lead,Day,2021-09-02,,,3483.0
+146,Pulau Pinang,Dispatcher,Day,2020-05-20,,,2368.0
+147,Pulau Pinang,Packer,Night,2021-07-02,,,1881.0
+148,Pulau Pinang,Packer,Day,2021-09-11,,,1896.0
+149,Pulau Pinang,Dispatcher,Night,2023-07-04,,,2268.0
+150,Pulau Pinang,Picker,Night,2020-05-11,,,2132.0
+151,Pulau Pinang,Packer,Day,2020-05-01,,,2023.0
+152,Pulau Pinang,Dispatcher,Night,2020-10-09,,,2412.0
+153,Pulau Pinang,Team lead,Day,2023-07-14,,,3361.0
+154,Pulau Pinang,Packer,Day,2021-08-03,2024-09-25,Pay,1902.0
+155,Pulau Pinang,Picker,Day,2020-01-19,2024-07-04,Personal,1993.0
+156,Pulau Pinang,Picker,Day,2022-02-10,,,1970.0
+157,Pulau Pinang,Packer,Day,2022-07-02,2024-09-15,Career move,2058.0
+158,Pulau Pinang,Picker,Day,2023-10-28,,,2088.0
+159,Pulau Pinang,Picker,Night,2023-10-05,,,1959.0
+160,Pulau Pinang,Packer,Day,2023-03-09,2024-04-01,Career move,2041.0
+161,Pulau Pinang,Picker,Night,2021-08-17,,,1906.0
+162,Pulau Pinang,Team lead,Day,2021-10-21,2024-04-22,Workload,3196.0
+163,Pulau Pinang,Packer,Day,2020-04-30,2024-12-24,Personal,1862.0
+164,Pulau Pinang,Picker,Night,2023-05-12,2024-04-05,Career move,1947.0
+165,Pulau Pinang,Picker,Night,2020-07-14,,,1943.0
+166,Pulau Pinang,Picker,Day,2021-06-15,2024-07-12,Workload,2132.0
+167,Pulau Pinang,Packer,Day,2023-02-17,2025-10-17,Career move,1922.0
+168,Pulau Pinang,Packer,Day,2020-12-17,2025-09-09,Career move,1930.0
+169,Pulau Pinang,Packer,Day,2022-12-19,,,1860.0
+170,Pulau Pinang,Packer,Day,2020-05-28,,,1851.0
+171,Pulau Pinang,Picker,Day,2020-06-24,2025-01-11,Career move,1941.0
+172,Pulau Pinang,Packer,Day,2020-11-16,,,1870.0
+173,Pulau Pinang,Picker,Night,2023-04-14,,,1976.0
+174,Pulau Pinang,Team lead,Day,2023-08-20,,,3188.0
+175,Pulau Pinang,Picker,Day,2022-12-04,,,1930.0
+176,Pulau Pinang,Picker,Night,2023-08-20,,,2061.0
+177,Pulau Pinang,Picker,Day,2020-02-03,,,2144.0
+178,Pulau Pinang,Picker,Day,2021-10-12,,,1883.0
+179,Pulau Pinang,Picker,Night,2022-02-19,2024-02-10,Career move,2078.0
+180,Pulau Pinang,Picker,Day,2022-01-15,2024-10-15,Personal,2065.0
+181,Pulau Pinang,Picker,Day,2023-10-17,,,2044.0
+182,Pulau Pinang,Dispatcher,Day,2020-05-12,2024-01-05,Career move,2489.0
+183,Pulau Pinang,Dispatcher,Day,2021-08-18,,,2427.0
+184,Pulau Pinang,Team lead,Day,2022-03-10,,,3530.0
+185,Pulau Pinang,Picker,Day,2020-03-31,,,1924.0
+186,Pulau Pinang,Packer,Day,2022-01-09,2025-08-10,Personal,1962.0
+187,Pulau Pinang,Picker,Day,2022-02-01,2024-08-01,Workload,2063.0
+188,Pulau Pinang,Picker,Day,2022-02-16,2024-02-29,Workload,2134.0
+189,Pulau Pinang,Packer,Day,2021-01-20,,,1966.0
+190,Pulau Pinang,Picker,Night,2022-08-08,,,2154.0
+191,Sabah,Picker,Day,2021-10-01,,,2064.0
+192,Sabah,Dispatcher,Day,2020-03-19,,,2491.0
+193,Sabah,Picker,Day,2021-11-12,,,2109.0
+194,Sabah,Dispatcher,Day,2023-07-04,2024-01-30,Pay,2503.0
+195,Sabah,Picker,Day,2022-12-03,,,2026.0
+196,Sabah,Packer,Night,2022-10-04,,,2044.0
+197,Sabah,Packer,Day,2022-06-28,2025-03-03,Career move,1843.0
+198,Sabah,Packer,Day,2021-10-24,,,2088.0
+199,Sabah,Picker,Night,2022-02-02,,,2110.0
+200,Sabah,Picker,Day,2023-08-17,,,2059.0
+201,Sabah,Dispatcher,Day,2021-12-29,2024-08-19,Career move,2279.0
+202,Sabah,Picker,Night,2020-05-30,,,1963.0
+203,Sabah,Picker,Day,2023-07-30,,,1951.0
+204,Sabah,Picker,Day,2023-05-12,,,1952.0
+205,Sabah,Picker,Night,2021-07-03,2024-06-30,Career move,2068.0
+206,Sabah,Packer,Day,2020-08-07,2024-01-19,Career move,2072.0
+207,Sabah,Picker,Day,2021-06-05,,,2071.0
+208,Sabah,Packer,Day,2023-04-08,2024-07-02,Personal,1939.0
+209,Sabah,Picker,Day,2022-06-13,,,2151.0
+210,Sabah,Picker,Day,2022-01-02,,,2122.0
+211,Sabah,Dispatcher,Night,2023-06-29,,,2486.0
+212,Sabah,Picker,Day,2022-09-03,,,1991.0
+213,Sabah,Picker,Night,2022-10-03,2025-03-07,Career move,2071.0
+214,Sabah,Picker,Night,2021-12-20,,,1994.0
+215,Sabah,Team lead,Night,2021-10-18,2025-12-20,Pay,3174.0
+216,Sabah,Packer,Night,2023-07-18,,,2002.0
+217,Sabah,Picker,Day,2021-12-29,2024-06-23,Pay,2075.0
+218,Sabah,Dispatcher,Night,2022-01-22,2024-02-09,Workload,2373.0
+219,Sabah,Packer,Day,2022-11-14,2024-02-02,Career move,2087.0
+220,Sabah,Picker,Day,2021-12-26,2024-11-04,Personal,2119.0
+221,Sabah,Picker,Night,2020-06-13,,,2043.0
+222,Sabah,Packer,Day,2022-04-05,2025-11-06,Career move,1849.0
+223,Sabah,Picker,Night,2020-07-10,2025-05-04,Workload,1885.0
+224,Sabah,Dispatcher,Day,2023-03-18,,,2471.0
+225,Sabah,Dispatcher,Night,2021-08-20,2025-04-10,Workload,2529.0
+226,Selangor,Packer,Day,2024-01-16,2024-06-26,Personal,1970.0
+227,Selangor,Picker,Day,2024-01-26,2025-04-01,Career move,1887.0
+228,Selangor,Dispatcher,Day,2024-01-24,2025-02-19,Workload,2305.0
+229,Johor,Dispatcher,Night,2024-01-29,2025-06-13,Pay,2327.0
+230,Pulau Pinang,Picker,Day,2024-01-01,,,2056.0
+231,Sabah,Picker,Night,2024-01-18,2025-03-08,Personal,2016.0
+232,Sabah,Picker,Day,2024-01-19,2025-06-12,Personal,1909.0
+233,Selangor,Picker,Night,2024-02-12,2024-05-28,Pay,2020.0
+234,Pulau Pinang,Picker,Night,2024-02-07,,,2123.0
+235,Pulau Pinang,Picker,Day,2024-02-03,,,2003.0
+236,Sabah,Dispatcher,Day,2024-02-27,,,2306.0
+237,Sabah,Picker,Night,2024-02-07,2024-07-30,Career move,2042.0
+238,Selangor,Picker,Night,2024-04-30,,,2140.0
+239,Selangor,Packer,Day,2024-04-12,2024-08-14,Pay,1865.0
+240,Selangor,Packer,Night,2024-04-24,,,1876.0
+241,Johor,Picker,Day,2024-04-06,,,2039.0
+242,Johor,Picker,Day,2024-04-15,,,1975.0
+243,Johor,Team lead,Day,2024-04-22,,,3516.0
+244,Pulau Pinang,Dispatcher,Night,2024-04-21,2025-07-31,Workload,2495.0
+245,Pulau Pinang,Picker,Day,2024-04-17,2024-11-01,Career move,1921.0
+246,Pulau Pinang,Dispatcher,Night,2024-04-11,,,2549.0
+247,Selangor,Packer,Day,2024-05-16,,,2008.0
+248,Selangor,Team lead,Day,2024-05-27,,,3330.0
+249,Johor,Packer,Night,2024-05-24,2025-02-14,Personal,1903.0
+250,Selangor,Picker,Night,2024-06-19,,,2062.0
+251,Selangor,Packer,Day,2024-06-24,,,2078.0
+252,Selangor,Picker,Night,2024-06-18,,,1891.0
+253,Selangor,Packer,Day,2024-06-09,,,1935.0
+254,Selangor,Dispatcher,Day,2024-06-06,,,2570.0
+255,Sabah,Picker,Day,2024-06-23,,,1987.0
+256,Sabah,Packer,Day,2024-06-14,,,1843.0
+257,Johor,Picker,Night,2024-07-06,,,1908.0
+258,Pulau Pinang,Picker,Night,2024-07-26,,,2073.0
+259,Pulau Pinang,Packer,Day,2024-07-24,,,2024.0
+260,Sabah,Picker,Day,2024-07-21,,,1912.0
+261,Sabah,Picker,Night,2024-07-02,,,1941.0
+262,Selangor,Picker,Day,2024-08-23,,,2038.0
+263,Johor,Picker,Day,2024-08-04,2024-10-29,Career move,2072.0
+264,Johor,Picker,Day,2024-08-16,,,1924.0
+265,Johor,Packer,Day,2024-08-05,2025-04-26,Pay,1958.0
+266,Pulau Pinang,Dispatcher,Day,2024-08-30,,,2445.0
+267,Sabah,Picker,Day,2024-08-22,,,1894.0
+268,Selangor,Packer,Day,2024-09-24,,,1894.0
+269,Johor,Picker,Day,2024-09-25,,,2137.0
+270,Johor,Picker,Day,2024-09-12,,,2126.0
+271,Johor,Packer,Day,2024-09-11,,,1921.0
+272,Pulau Pinang,Picker,Day,2024-09-01,,,2123.0
+273,Pulau Pinang,Picker,Day,2024-09-16,,,2057.0
+274,Pulau Pinang,Team lead,Night,2024-09-12,2024-10-08,Workload,3556.0
+275,Johor,Packer,Day,2024-10-23,2025-10-05,Workload,2097.0
+276,Johor,Packer,Day,2024-10-26,2025-02-17,Career move,2001.0
+277,Pulau Pinang,Dispatcher,Day,2024-10-28,,,2413.0
+278,Pulau Pinang,Dispatcher,Day,2024-10-05,,,2304.0
+279,Selangor,Dispatcher,Day,2024-11-20,,,2434.0
+280,Selangor,Packer,Night,2024-11-30,,,1942.0
+281,Pulau Pinang,Dispatcher,Day,2024-11-19,,,2473.0
+282,Sabah,Packer,Night,2024-11-29,,,1857.0
+283,Pulau Pinang,Picker,Day,2024-12-17,,,2114.0
+284,Selangor,Picker,Day,2025-01-25,2025-04-08,Pay,2151.0
+285,Selangor,Dispatcher,Day,2025-01-26,,,2326.0
+286,Selangor,Picker,Night,2025-01-06,2025-08-29,Workload,2057.0
+287,Selangor,Picker,Day,2025-01-12,,,2105.0
+288,Selangor,Picker,Day,2025-01-26,,,2035.0
+289,Selangor,Picker,Day,2025-01-07,,,2142.0
+290,Johor,Picker,Day,2025-01-23,2025-06-29,Workload,2023.0
+291,Johor,Packer,Day,2025-01-10,2025-10-06,Pay,1907.0
+292,Johor,Picker,Night,2025-01-12,,,2012.0
+293,Johor,Picker,Day,2025-01-02,2025-09-11,Personal,2017.0
+294,Johor,Picker,Night,2025-01-19,2025-10-06,Pay,1951.0
+295,Johor,Team lead,Day,2025-01-29,,,3466.0
+296,Pulau Pinang,Picker,Day,2025-01-26,,,2053.0
+297,Pulau Pinang,Picker,Night,2025-01-26,,,1984.0
+298,Pulau Pinang,Packer,Day,2025-01-09,,,1948.0
+299,Pulau Pinang,Dispatcher,Day,2025-01-11,,,2381.0
+300,Pulau Pinang,Picker,Night,2025-01-31,2025-07-21,Career move,2005.0
+301,Pulau Pinang,Picker,Night,2025-01-16,,,2028.0
+302,Sabah,Picker,Day,2025-01-07,,,1973.0
+303,Sabah,Picker,Day,2025-01-01,,,2109.0
+304,Sabah,Packer,Day,2025-01-03,,,2086.0
+305,Selangor,Packer,Night,2025-02-05,,,1976.0
+306,Selangor,Picker,Night,2025-02-05,,,2079.0
+307,Selangor,Team lead,Day,2025-02-04,,,3532.0
+308,Selangor,Picker,Night,2025-02-19,,,1934.0
+309,Selangor,Packer,Night,2025-02-23,,,1885.0
+310,Johor,Packer,Day,2025-02-19,,,1853.0
+311,Johor,Picker,Day,2025-02-24,2025-03-05,Workload,2004.0
+312,Johor,Packer,Night,2025-02-10,,,1923.0
+313,Johor,Team lead,Day,2025-02-11,,,3361.0
+314,Pulau Pinang,Dispatcher,Day,2025-02-18,,,2408.0
+315,Selangor,Packer,Day,2025-03-24,,,1885.0
+316,Johor,Picker,Night,2025-03-04,,,1990.0
+317,Johor,Picker,Day,2025-03-16,,,1888.0
+318,Sabah,Picker,Day,2025-03-10,,,2030.0
+319,Sabah,Picker,Day,2025-03-04,,,1956.0
+320,Sabah,Picker,Day,2025-03-13,,,1911.0
+321,Selangor,Packer,Day,2025-04-25,2025-06-14,Personal,1851.0
+322,Selangor,Picker,Day,2025-04-27,,,2080.0
+323,Selangor,Dispatcher,Day,2025-04-23,,,2339.0
+324,Selangor,Dispatcher,Day,2025-04-17,,,2477.0
+325,Johor,Picker,Day,2025-04-17,2025-07-17,Workload,2108.0
+326,Johor,Packer,Day,2025-04-23,,,1969.0
+327,Sabah,Picker,Night,2025-04-12,,,1917.0
+328,Selangor,Team lead,Day,2025-05-02,,,3386.0
+329,Selangor,Packer,Night,2025-05-11,,,1853.0
+330,Johor,Picker,Day,2025-05-22,2025-12-15,Workload,2109.0
+331,Johor,Picker,Night,2025-05-09,,,2093.0
+332,Sabah,Picker,Night,2025-05-22,,,1993.0
+333,Selangor,Packer,Day,2025-06-09,,,1906.0
+334,Selangor,Picker,Night,2025-06-06,,,2079.0
+335,Johor,Picker,Night,2025-06-05,2025-11-15,Pay,2039.0
+336,Johor,Packer,Night,2025-06-12,,,1873.0
+337,Sabah,Dispatcher,Day,2025-06-06,,,2511.0
+338,Selangor,Picker,Day,2025-07-15,,,1974.0
+339,Selangor,Picker,Night,2025-07-25,,,2130.0
+340,Johor,Picker,Day,2025-07-14,,,2112.0
+341,Johor,Packer,Day,2025-07-20,,,1908.0
+342,Pulau Pinang,Picker,Day,2025-07-09,,,1951.0
+343,Pulau Pinang,Picker,Night,2025-07-05,2025-08-28,Career move,1991.0
+344,Selangor,Picker,Day,2025-08-18,,,2105.0
+345,Selangor,Picker,Day,2025-08-26,,,1917.0
+346,Johor,Packer,Day,2025-08-01,,,1919.0
+347,Johor,Picker,Day,2025-08-09,,,2065.0
+348,Pulau Pinang,Picker,Day,2025-08-31,,,1889.0
+349,Pulau Pinang,Dispatcher,Day,2025-08-21,,,2275.0
+350,Selangor,Picker,Day,2025-09-25,,,2093.0
+351,Selangor,Picker,Night,2025-09-11,,,2026.0
+352,Johor,Picker,Day,2025-09-29,,,2036.0
+353,Johor,Picker,Night,2025-09-15,,,1950.0
+354,Pulau Pinang,Packer,Night,2025-09-22,,,1978.0
+355,Selangor,Picker,Day,2025-10-05,,,2033.0
+356,Johor,Packer,Night,2025-10-11,,,1946.0
+357,Johor,Picker,Day,2025-10-07,,,2150.0
+358,Pulau Pinang,Picker,Day,2025-10-21,,,1894.0
+359,Selangor,Team lead,Day,2025-11-17,,,3294.0
+360,Selangor,Picker,Night,2025-11-02,,,2120.0
+361,Johor,Packer,Day,2025-11-18,,,1889.0
+362,Johor,Dispatcher,Night,2025-11-16,,,2570.0
+363,Sabah,Picker,Day,2025-11-06,,,1999.0
+364,Selangor,Dispatcher,Night,2025-12-27,,,2309.0
+365,Johor,Dispatcher,Day,2025-12-27,,,2287.0
+366,Johor,Picker,Night,2025-12-20,,,1972.0
+367,Sabah,Picker,Night,2025-12-08,,,2138.0
