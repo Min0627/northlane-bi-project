@@ -30,7 +30,7 @@ Any link between the simulated company and the real statistics comes from how th
 | employees | warehouse employee | orders, by site and month |
 | budget | month and category (2025) | products, by category |
 
-`northlane.db` is a SQLite database with the same raw tables already loaded.
+`northlane.db` holds the same raw tables, ready to copy into PostgreSQL.
 
 ## Market data (real)
 
@@ -62,10 +62,13 @@ Cleaning results from `02_clean_data.sql`:
 
 ## How to run
 
-1. Open `northlane.db` in a SQLite tool, such as DB Browser for SQLite.
-2. Run `01_profit_headline.sql` to see the problem: sales up, profit down.
-3. Run `02_clean_data.sql` to create the `clean_*` views. All nine checks should say PASS.
-4. Optional: run `load_opendosm.py` to add the real market data.
+The analysis SQL is written for PostgreSQL. `northlane.db` (SQLite) is only used to carry the raw tables.
+
+1. Run `pip install pandas sqlalchemy psycopg2-binary`.
+2. Optional: run `python load_opendosm.py` to add the real market data to `northlane.db`.
+3. Run `python load_postgres.py` to create the `northlane` database in PostgreSQL.
+4. Run `01_profit_headline.sql` to see the problem: sales up, profit down.
+5. Run `02_clean_data.sql` to create the `clean_*` views. All nine checks should say PASS.
 
 ## Definitions
 

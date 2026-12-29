@@ -1,3 +1,4 @@
+-- 01. Written for PostgreSQL.
 -- Q1. Sales are up. Is profit?
 -- Contribution = net sales - refunds - product cost - shipping.
 -- All amounts are in ringgit (RM).
@@ -17,7 +18,7 @@ line_totals AS (           -- aggregate to order level before joining shipping
     LEFT JOIN returns r ON r.order_line_id = l.order_line_id
     GROUP BY l.order_id
 )
-SELECT SUBSTR(o.order_date, 1, 4)                    AS order_year,
+SELECT EXTRACT(YEAR FROM o.order_date)               AS order_year,
        COUNT(*)                                      AS orders,
        ROUND(SUM(t.gross_sales))                     AS gross_sales,
        ROUND(SUM(t.gross_sales - t.net_sales))       AS discounts,
@@ -29,5 +30,5 @@ SELECT SUBSTR(o.order_date, 1, 4)                    AS order_year,
                  - t.product_cost - o.shipping_cost)) AS contribution
 FROM orders o
 JOIN line_totals t ON t.order_id = o.order_id
-GROUP BY SUBSTR(o.order_date, 1, 4)
+GROUP BY EXTRACT(YEAR FROM o.order_date)
 ORDER BY order_year;

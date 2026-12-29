@@ -1,7 +1,7 @@
 -- 02. Clean the raw data
 -- Raw tables are never changed. Cleaned versions are views named clean_*,
 -- so every fix can be traced and the script can be run again safely.
--- Written for SQLite.
+-- Written for PostgreSQL.
 
 -- ---------------------------------------------------------------
 -- Fix 1. State names
@@ -65,7 +65,7 @@ SELECT order_id, customer_id, fulfilment_site, channel,
             WHEN delivered_date > promised_date THEN 1
             ELSE 0 END AS is_late,
        CASE WHEN delivered_date > promised_date
-            THEN CAST(JULIANDAY(delivered_date) - JULIANDAY(promised_date) AS INTEGER)
+            THEN delivered_date - promised_date
             WHEN delivered_date IS NOT NULL THEN 0 END AS days_late
 FROM orders;
 
