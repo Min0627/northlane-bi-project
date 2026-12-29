@@ -52,6 +52,21 @@ Source: Department of Statistics Malaysia (OpenDOSM), licensed under [CC BY 4.0]
 - `customers.state` mixes spellings, such as KL, Penang and Malacca
 - Some `orders.delivered_date` values are missing
 
+Cleaning results from `02_clean_data.sql`:
+
+| Problem | Rows | Decision |
+|---|---|---|
+| State spelled differently | 584 customers | Mapped to the official OpenDOSM name |
+| Duplicate order lines | 793 | Kept one copy; the extra rows overstated net sales by RM271K |
+| No delivery date | 324 orders | Kept in sales, left out of late-delivery rates |
+
+## How to run
+
+1. Open `northlane.db` in a SQLite tool, such as DB Browser for SQLite.
+2. Run `01_profit_headline.sql` to see the problem: sales up, profit down.
+3. Run `02_clean_data.sql` to create the `clean_*` views. All nine checks should say PASS.
+4. Optional: run `load_opendosm.py` to add the real market data.
+
 ## Definitions
 
 - **Contribution** = net sales - refunds - product cost - shipping. It excludes payroll and overheads.
