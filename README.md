@@ -69,6 +69,21 @@ The analysis SQL is written for PostgreSQL. `northlane.db` (SQLite) is only used
 3. Run `python load_postgres.py` to create the `northlane` database in PostgreSQL.
 4. Run `01_profit_headline.sql` to see the problem: sales up, profit down.
 5. Run `02_clean_data.sql` to create the `clean_*` views. All nine checks should say PASS.
+6. Run `03_profit_bridge.sql` to split the profit change into its causes.
+
+## Findings so far
+
+| Step | RM |
+|---|---|
+| 2024 profit | 4,285,487 |
+| Gain from selling more | +605,565 |
+| Lost to deeper discounts | -462,051 |
+| Lost to more refunds | -172,712 |
+| Change in shipping cost | -16,784 |
+| Change in product cost | -4,769 |
+| 2025 profit | 4,234,735 |
+
+Each loss is the amount by which that cost grew faster than full-price sales. Some of the extra sales may have come from the discounts, so the discount figure is not proof that they failed. Steps may differ from the total by RM1 because of rounding.
 
 ## Definitions
 
