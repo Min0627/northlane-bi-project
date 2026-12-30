@@ -9,6 +9,7 @@
 -- Decision: map each variant to the official OpenDOSM name, so sales
 --           can be joined to the real state-level statistics.
 -- ---------------------------------------------------------------
+DROP VIEW IF EXISTS order_report;   -- made by file 04; run 04 again after this file
 DROP VIEW IF EXISTS clean_customers;
 DROP TABLE IF EXISTS state_alias;
 

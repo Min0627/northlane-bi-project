@@ -70,6 +70,7 @@ The analysis SQL is written for PostgreSQL. `northlane.db` (SQLite) is only used
 4. Run `01_profit_headline.sql` to see the problem: sales up, profit down.
 5. Run `02_clean_data.sql` to create the `clean_*` views. All nine checks should say PASS.
 6. Run `03_profit_bridge.sql` to split the profit change into its causes.
+7. Run `04_order_report.sql` to create `order_report`, one row per order, for Power BI.
 
 ## Findings so far
 
